@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Shop</title>
+    <link rel="stylesheet" href="./css/CarShop.css">
+    <script src="./java/CarShop.js"></script>
+</head>
+<body>
+    <nav>
+        <ul>
+          <li>
+            <a href="./HomePage.html">Home Page</a>
+          </li>
+          <li>
+            <a href="./Showroom.html">Showroom</a>
+          </li>
+          <li>
+            <a href="./AboutUs.html">About Us</a>
+          </li>
+          <li>
+            <a href="./LoginPage.html">Login</a>
+          </li>
+        </ul>
+      </nav>
+
+      <header>
+        <h1>Welcome to Our Car Shop</h1>
+    </header>
+
+    <main>
+        <section id="used-vehicles">
+            <h2>Used Vehicles</h2>
+            <div class="vehicle">
+                <img src="./images/Gambar 16.jpeg" alt="">
+                <p>Car: Nissan Skyline GTR R34</p>
+                <p>Brand: Nissan</p>
+                <p>Price: Rp1.500.000.000</p>
+            </div>
+            <div class="vehicle">
+                <img src="./images/Gambar 17.jpeg" alt="">
+                <p>Car: Chevrolet Camaro</p>
+                <p>Brand: Chevrolet</p>
+                <p>Price: Rp1.251.000.000</p>
+            </div>
+            <div class="vehicle">
+                <img src="./images/Gambar 18.jpg" alt="">
+                <p>Car: Ford Mustang Shelby GT500</p>
+                <p>Brand: Ford</p>
+                <p>Price: Rp10.000.000.000</p>
+            </div>
+        </section>
+
+        <section id="new-vehicles">
+            <h2>New Vehicles</h2>
+            <div class="vehicle">
+                <img src="./images/Gambar 19.jpg" alt="">
+                <p>Car: Genesis G90</p>
+                <p>Brand: Genesis</p>
+                <p>Price: Rp1.160.000.000</p>
+            </div>
+            <div class="vehicle">
+                <img src="./images/Gambar 20.jpeg" alt="">
+                <p>Car: Bugatti Chiron</p>
+                <p>Brand: Bugatti</p>
+                <p>Price: Rp45.161.700.000</p>
+            </div>
+            <div class="vehicle">
+                <img src="./images/Gambar 21.jpg" alt="">
+                <p>Car: Lambhorghini Aventador SVJ</p>
+                <p>Brand: Lambhorghini</p>
+                <p>Price: Rp8.700.000</p>
+            </div>
+        </section>
+
+        <section id="brand-logos">
+            <h2>Our Brands</h2>
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./images/Logo 2.jpg" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/Logo 1.jpeg" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/Logo 3.jpeg" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/Logo 4.jpg" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/Logo 5.jpg" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/Logo 6.jpeg" alt="">
+                    </div>
+                </div>
+                <button class="prev" onclick="moveCarousel('brand-logos', -1)">❮</button>
+                <button class="next" onclick="moveCarousel('brand-logos', 1)">❯</button>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-bottom">
+        <p>&copy; 2024 DiamondCut Motors. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="./css/LoginPage.css">
+    <script src="./java/LoginPage.js" defer></script>
+</head>
+<body>
+    <div class="background">
+        <img src="./images/Gambar 15.jpg" alt="">
+    </div>
+    <div class="form-container">
+        <form id="myform"> 
+            <label for="email">Email: </label>
+            <input type="email" name="email" id="email" required>
+            <br>
+
+            <label for="password">Password: </label>
+            <input type="password" name="password" id="password" required>
+            <br>
+
+            <button type="button" onclick="validateForm()">Submit</button>
+        </form>
+        <div id="errorMessage"></div>
+    </div>
+</body>
+</html>
